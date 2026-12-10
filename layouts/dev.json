@@ -1,0 +1,8 @@
+{
+  "session": "dev",
+  "windows": [
+    { "name": "edit", "command": "nvim", "panes": 1 },
+    { "name": "shell", "command": "", "panes": 2 },
+    { "name": "logs", "command": "tail", "panes": 1 }
+  ]
+}
