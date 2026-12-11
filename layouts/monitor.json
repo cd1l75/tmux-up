@@ -1,0 +1,7 @@
+{
+  "session": "monitor",
+  "windows": [
+    { "name": "top", "command": "top", "panes": 2 },
+    { "name": "watch", "command": "watch", "panes": 1 }
+  ]
+}
